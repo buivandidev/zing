@@ -1,0 +1,197 @@
+/* Reset CSS cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #151514;
+    line-height: 1.6;
+    background-color: #fcfcfc;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: transparent;
+}
+
+.logo1{
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+    color: #c5a059;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+    color: #c5a059;
+    letter-spacing: 2px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    margin: 0 15px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.btn-reserve {
+    background-color: rgb(224, 27, 112);
+    
+    color: rgb(26, 26, 160);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(circle, #ffffff 0%, #f4f4f4 100%); /* Tạo hiệu ứng mờ ảo phía sau */
+}
+
+.subtitle {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #c5a059;
+    border: 1px solid #c5a059;
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    color: #1a1a1a;
+    margin: 20px 0;
+}
+
+.hero h1 i {
+    color: #c5a059; /* Chữ Exceptional in nghiêng màu vàng */
+}
+
+.hero-btns {
+    margin-top: 30px;
+}
+
+.btn-gold {
+    background-color: #c5a059;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #c5a059;
+    color: #c5a059;
+    padding: 15px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+/* Features Section */
+.features {
+    padding: 100px 8%;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    border-bottom: 2px solid #e49b15;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.section-title p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 0;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.feature-card {
+    background: #edf116;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+    transition: 0.5s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+.icon {
+    font-size: 30px;
+    color: #c5a059;
+    margin-bottom: 20px;
+}
+
+/* CTA Section */
+.cta {
+    background-color: #c5a059;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.btn-white {
+    background: white;
+    color: #c5a059;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    margin-top: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    padding: 40px 8%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #0e1ce7;
+}
